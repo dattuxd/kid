@@ -1,68 +1,38 @@
-# -----------------------------------------------
-# 🔸 StrangerMusic Project
-# 🔹 Developed & Maintained by: Shashank Shukla (https://github.com/itzshukla)
-# 📅 Copyright © 2022 – All Rights Reserved
-#
-# 📖 License:
-# This source code is open for educational and non-commercial use ONLY.
-# You are required to retain this credit in all copies or substantial portions of this file.
-# Commercial use, redistribution, or removal of this notice is strictly prohibited
-# without prior written permission from the author.
-#
-# ❤️ Made with dedication and love by ItzShukla
-# -----------------------------------------------
-
+pyrofork
+gTTS
 aiofiles
 aiohttp
-apscheduler
 asyncio
-bard 
 beautifulsoup4
-bs4
 dnspython
-emojis
 ffmpeg-python
 gitpython
-gpytranslate
-gtts
 hachoir
 heroku3
 httpx
-instaloader
-lexica-api
-motor 
+motor
 numpy
 opencv-python
+pytz
 pillow==9.5.0
 psutil
-pickledb
-pycountry
-pycryptodome
-pydub
-pyfiglet
+py-tgcalls==0.9.7
 pykeyboard
+kurigram==2.1.35
 python-dotenv
-python-whois
-pyshorteners
-pyttsx3
-pytz
-pyrofork
-py-tgcalls
-pyrofork
 pyyaml
-py-yt-search
-qrcode
 requests
-SafoneAPI
 speedtest-cli
-SpeechRecognition
-search_engine_parser
 spotipy
-telegraph
 tgcrypto
+telegraph 
 unidecode
-uvloop==0.21.0; sys_platform != "win32"
-wget
 youtube-search
 youtube-search-python
+py-yt-search
 yt-dlp
+# ===========================================
+# ©️ 2025 Nand Yaduwanshi , aka @NoxxOP
+# 🔗 GitHub : https://github.com/NoxxOP/ShrutiMusic
+# 📢 Telegram Channel : https://t.me/ShrutiBots
+# ===========================================
